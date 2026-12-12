@@ -12,7 +12,7 @@ class Expensetracker {
         int largest = 0;
 
         System.out.print("Enter your name: ");
-        name = sc.nextLine();
+        name = sc.nextLine(); 
 
         System.out.print("Enter your daily budget: ");
         budget = sc.nextInt();
